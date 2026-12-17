@@ -3,7 +3,7 @@
 Script to wait for an artifact to appear on Maven Central or to monitor coordinates for new
 versions.
 
-Just release a new artifact and want to know when you can start using it?
+Just released a new artifact and want to know when you can start using it?
 ```
 dependency-watch await com.example:example:1.1.0 && say "Example 1.1.0 is available!"
 ```
